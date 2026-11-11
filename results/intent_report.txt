@@ -1,0 +1,12 @@
+                 precision    recall  f1-score   support
+
+ account_access      0.875     0.914     0.894      1858
+billing_dispute      0.807     0.916     0.858      2722
+  card_declined      0.945     0.919     0.932      2979
+  fee_complaint      1.000     0.917     0.956      1930
+    fraud_claim      0.998     0.920     0.958      3253
+  refund_status      0.902     0.921     0.911      2258
+
+       accuracy                          0.918     15000
+      macro avg      0.921     0.918     0.918     15000
+   weighted avg      0.923     0.918     0.919     15000

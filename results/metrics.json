@@ -1,0 +1,49 @@
+{
+  "n_cases": 60000,
+  "escalation_rate": 0.2716,
+  "intent_macro_f1": 0.9182,
+  "escalation": {
+    "Tabular only": {
+      "roc_auc": 0.7198,
+      "pr_auc": 0.5312,
+      "precision_at_top10pct": 0.67,
+      "recall_at_top10pct": 0.2467
+    },
+    "Multimodal (tabular + text)": {
+      "roc_auc": 0.8179,
+      "pr_auc": 0.6275,
+      "precision_at_top10pct": 0.7247,
+      "recall_at_top10pct": 0.2668
+    }
+  },
+  "multimodal_lift_pct": {
+    "roc_auc": 13.6,
+    "pr_auc": 18.1,
+    "precision_at_top10pct": 8.2,
+    "recall_at_top10pct": 8.1
+  },
+  "shap_mean_abs_top10": {
+    "frustration_hits": 0.8726,
+    "crm_contacts_30d": 0.2855,
+    "transcript_chars": 0.1647,
+    "hold_seconds": 0.1589,
+    "tenure_months": 0.1447,
+    "p_card_declined": 0.1373,
+    "p_fee_complaint": 0.1273,
+    "customer_turns": 0.0997,
+    "p_refund_status": 0.0474,
+    "amount": 0.0378
+  },
+  "example_explanation": {
+    "case_id": 28506,
+    "escalation_risk": 0.953,
+    "top_drivers": {
+      "crm_contacts_30d": 2.352,
+      "frustration_hits": 0.994,
+      "hold_seconds": 0.437,
+      "customer_turns": 0.323,
+      "tenure_months": 0.181
+    },
+    "transcript_excerpt": "fraud claim: issued temporary credit; transferred to specialist. cust upset, requested supv. customer: merchant overcharged me. agent: i can help with that, let me pull up your account. customer: nobody is helping me. agent: i understand your frustration."
+  }
+}
